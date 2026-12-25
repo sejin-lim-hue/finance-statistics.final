@@ -1,0 +1,12 @@
+﻿code,quarter,announcement,timing,kind,actual,estimate,scope,source,estimate_source,estimate_note,name,id,event,estimate_verified,date_verification
+000040,2026Q1,2026-05-15,unknown,분기보고서,,,미확인,https://opendart.fss.or.kr/xbrl/viewer/main.do?rcpNo=20260515000945,,,KR모터스,000040_2026Q1,2026-05-15,False,DART 문서 날짜 확인; 현재 명칭 다이나맥(구 KR모터스)
+000040,2026Q2,2026-08-13,same,반기보고서,,,미확인,https://samara.kr/disclosure/20260813001073,,15:09 접수: https://www.k5.co.kr/stock/000040/official_notice?page=2,KR모터스,000040_2026Q2,2026-08-13,False,공개 자료 날짜 재확인
+000270,2026Q2,2026-07-24,same,잠정실적/IR,26285.0,27866.0,연결,https://www.hyundaimotorgroup.com/ko/news/kia-2026-q2-earnings,https://www.yna.co.kr/view/AKR20260711040800003,7/12 발표 전 컨센서스; 발표일 14시경,기아,000270_2026Q2,2026-07-24,True,공개 자료 날짜 재확인
+001390,2026Q1,2026-05-07,same,잠정실적,645.93,,연결,https://www.datatooza.com/article/20260507152315112152ef3e5898_80,,15:23 기사,KG케미칼,001390_2026Q1,2026-05-07,False,당일 15:23 기사; 공시 시각 미확인
+001390,2026Q2,2026-08-12,same,잠정실적,909.0,,연결,https://samara.kr/disclosure/20260812800306,,,KG케미칼,001390_2026Q2,2026-08-12,False,공시 날짜 확인; 시각 미확인
+003620,2026Q2,2026-07-28,same,잠정실적,88.0,82.0,별도,https://samara.kr/disclosure/20260728800329,https://www.awakeplus.co.kr/board/daily_data/2810,7/30 사후 요약의 예상치; 원 추정 시점·회계기준 미확인; 12:59 공시,KG모빌리티,003620_2026Q2,2026-07-28,False,공개 자료 날짜 재확인
+005380,2026Q2,2026-07-23,same,잠정실적/IR,28509.0,31033.0,연결,https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-2026-q2-earnings,https://www.yna.co.kr/view/AKR20260711040800003,7/12 발표 전 컨센서스,현대차,005380_2026Q2,2026-07-23,True,공개 자료 날짜 재확인
+381970,2026Q1,2026-05-14,same,잠정실적,142.0,217.0,별도,https://dartbrief.com/disclosures/20260514800100,https://www.awakeplus.co.kr/data/view/20260515001013,5/15 사후 요약의 예상치; 원 추정 시점 미확인,KG모빌리티플랫폼,381970_2026Q1,2026-05-14,False,공개 자료 날짜 재확인
+381970,2026Q2,2026-08-14,next,반기보고서/실적,-336.0,181.0,별도,https://samara.kr/disclosure/20260814002373,https://www.awakeplus.co.kr/board/daily_data/2893,8/14 사후 요약의 예상치; 원 추정 시점 미확인; 15:37 발표,KG모빌리티플랫폼,381970_2026Q2,2026-08-18,False,공개 자료 날짜 재확인
+900140,2026Q1,2026-05-28,next,분기보고서,,,미확인,https://www.awakeplus.co.kr/disclosure/900140?d=0,,16:38 접수; 다음날 언론 실적 보도,엘브이엠씨홀딩스,900140_2026Q1,2026-05-29,False,공개 자료 날짜 재확인
+900140,2026Q2,2026-08-28,next,반기보고서,,,미확인,https://www.awakeplus.co.kr/disclosure/900140?d=0,,16:29 접수,엘브이엠씨홀딩스,900140_2026Q2,2026-08-31,False,공개 자료 날짜 재확인

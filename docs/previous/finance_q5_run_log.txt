@@ -1,0 +1,118 @@
+
+fq5_company_results
+  code  pbr_2023  pbr_2024  pbr_2025  roe_2023  roe_2024  roe_2025      name  return_2026-09-02  return_2026-10-16  pbr_change_24_25  low_2024  resolved_2025  low_2025
+000040      1.85      0.84      0.89    -59.28    -42.75     -4.97     KR모터스         -35.294118         -56.018100              0.05      True          False      True
+000270      0.85      0.71      0.77     20.44     19.09     12.92        기아         -20.713830         -29.318037              0.06      True          False      True
+001390      0.51      0.27      0.35     11.06      6.62      7.14     KG케미칼         -30.503145         -37.893082              0.08      True          False      True
+003620      1.60      0.56      0.48      0.82      2.70      3.21    KG모빌리티         -41.176471         -41.968326             -0.08      True          False      True
+005380      0.58      0.51      0.67     13.68     12.43      8.41       현대차         -32.014388         -43.525180              0.16      True          False      True
+381970      2.40      2.73      3.49     11.80     19.09     22.63 KG모빌리티플랫폼         -43.772563         -42.960289              0.76     False          False     False
+900140      1.06      0.60      0.62    -10.26      0.27      0.65  엘브이엠씨홀딩스         -30.729167         -38.194444              0.02      True          False      True
+
+fq5_transitions
+ start  end  threshold  n  start_low  end_low  persist  resolved  new_low  resolution_pct
+  2023 2024        0.6  7          2        3        2         0        1        0.000000
+  2023 2024        0.8  7          2        5        2         0        3        0.000000
+  2023 2024        1.0  7          3        6        3         0        3        0.000000
+  2023 2025        0.6  7          2        2        1         1        1       50.000000
+  2023 2025        0.8  7          2        5        2         0        3        0.000000
+  2023 2025        1.0  7          3        6        3         0        3        0.000000
+  2024 2025        0.6  7          3        2        2         1        0       33.333333
+  2024 2025        0.8  7          5        5        5         0        0        0.000000
+  2024 2025        1.0  7          6        6        6         0        0        0.000000
+
+fq5_roe_transition_groups
+ start  end  threshold            roe_rule  roe_cut group  n  resolved  resolution_pct  mean_pbr_change
+  2023 2024        0.6 start_low_median_ge    12.37  high  1         0             0.0        -0.070000
+  2023 2024        0.6 start_low_median_ge    12.37   low  1         0             0.0        -0.240000
+  2023 2024        0.8 start_low_median_ge    12.37  high  1         0             0.0        -0.070000
+  2023 2024        0.8 start_low_median_ge    12.37   low  1         0             0.0        -0.240000
+  2023 2024        1.0 start_low_median_ge    13.68  high  2         0             0.0        -0.105000
+  2023 2024        1.0 start_low_median_ge    13.68   low  1         0             0.0        -0.240000
+  2023 2025        0.6 start_low_median_ge    12.37  high  1         1           100.0         0.090000
+  2023 2025        0.6 start_low_median_ge    12.37   low  1         0             0.0        -0.160000
+  2023 2025        0.8 start_low_median_ge    12.37  high  1         0             0.0         0.090000
+  2023 2025        0.8 start_low_median_ge    12.37   low  1         0             0.0        -0.160000
+  2023 2025        1.0 start_low_median_ge    13.68  high  2         0             0.0         0.005000
+  2023 2025        1.0 start_low_median_ge    13.68   low  1         0             0.0        -0.160000
+  2024 2025        0.6 start_low_median_ge     6.62  high  2         1            50.0         0.120000
+  2024 2025        0.6 start_low_median_ge     6.62   low  1         0             0.0        -0.080000
+  2024 2025        0.8 start_low_median_ge     6.62  high  3         0             0.0         0.100000
+  2024 2025        0.8 start_low_median_ge     6.62   low  2         0             0.0        -0.030000
+  2024 2025        1.0 start_low_median_ge     4.66  high  3         0             0.0         0.100000
+  2024 2025        1.0 start_low_median_ge     4.66   low  3         0             0.0        -0.003333
+
+fq5_return_groups
+ threshold        end               group  n  mean_return  median_return
+       0.6 2026-09-02             low_pbr  2   -35.839808     -35.839808
+       0.6 2026-09-02         not_low_pbr  5   -32.504813     -32.014388
+       0.6 2026-09-02    low_roe_positive  2   -35.839808     -35.839808
+       0.6 2026-09-02    low_roe_negative  0          NaN            NaN
+       0.6 2026-09-02        low_roe_zero  0          NaN            NaN
+       0.6 2026-09-02 low_roe_high_median  1   -30.503145     -30.503145
+       0.6 2026-09-02  low_roe_low_median  1   -41.176471     -41.176471
+       0.6 2026-10-16             low_pbr  2   -39.930704     -39.930704
+       0.6 2026-10-16         not_low_pbr  5   -42.003210     -42.960289
+       0.6 2026-10-16    low_roe_positive  2   -39.930704     -39.930704
+       0.6 2026-10-16    low_roe_negative  0          NaN            NaN
+       0.6 2026-10-16        low_roe_zero  0          NaN            NaN
+       0.6 2026-10-16 low_roe_high_median  1   -37.893082     -37.893082
+       0.6 2026-10-16  low_roe_low_median  1   -41.968326     -41.968326
+       0.8 2026-09-02             low_pbr  5   -31.027400     -30.729167
+       0.8 2026-09-02         not_low_pbr  2   -39.533340     -39.533340
+       0.8 2026-09-02    low_roe_positive  5   -31.027400     -30.729167
+       0.8 2026-09-02    low_roe_negative  0          NaN            NaN
+       0.8 2026-09-02        low_roe_zero  0          NaN            NaN
+       0.8 2026-09-02 low_roe_high_median  3   -27.743788     -30.503145
+       0.8 2026-09-02  low_roe_low_median  2   -35.952819     -35.952819
+       0.8 2026-10-16             low_pbr  5   -38.179814     -38.194444
+       0.8 2026-10-16         not_low_pbr  2   -49.489194     -49.489194
+       0.8 2026-10-16    low_roe_positive  5   -38.179814     -38.194444
+       0.8 2026-10-16    low_roe_negative  0          NaN            NaN
+       0.8 2026-10-16        low_roe_zero  0          NaN            NaN
+       0.8 2026-10-16 low_roe_high_median  3   -36.912100     -37.893082
+       0.8 2026-10-16  low_roe_low_median  2   -40.081385     -40.081385
+       1.0 2026-09-02             low_pbr  6   -31.738520     -31.371778
+       1.0 2026-09-02         not_low_pbr  1   -43.772563     -43.772563
+       1.0 2026-09-02    low_roe_positive  5   -31.027400     -30.729167
+       1.0 2026-09-02    low_roe_negative  1   -35.294118     -35.294118
+       1.0 2026-09-02        low_roe_zero  0          NaN            NaN
+       1.0 2026-09-02 low_roe_high_median  3   -27.743788     -30.503145
+       1.0 2026-09-02  low_roe_low_median  3   -35.733252     -35.294118
+       1.0 2026-10-16             low_pbr  6   -41.152861     -40.081385
+       1.0 2026-10-16         not_low_pbr  1   -42.960289     -42.960289
+       1.0 2026-10-16    low_roe_positive  5   -38.179814     -38.194444
+       1.0 2026-10-16    low_roe_negative  1   -56.018100     -56.018100
+       1.0 2026-10-16        low_roe_zero  0          NaN            NaN
+       1.0 2026-10-16 low_roe_high_median  3   -36.912100     -37.893082
+       1.0 2026-10-16  low_roe_low_median  3   -45.393623     -41.968326
+
+fq5_return_correlations
+ threshold        end     group  n   pearson  spearman
+       0.6 2026-09-02       all  7 -0.120671  0.000000
+       0.6 2026-10-16       all  7  0.466226  0.285714
+       0.8 2026-09-02       all  7 -0.120671  0.000000
+       0.8 2026-09-02   low_pbr  5  0.698143  0.500000
+       0.8 2026-09-02 low_ex_KR  5  0.698143  0.500000
+       0.8 2026-10-16       all  7  0.466226  0.285714
+       0.8 2026-10-16   low_pbr  5  0.567110  0.300000
+       0.8 2026-10-16 low_ex_KR  5  0.567110  0.300000
+       1.0 2026-09-02       all  7 -0.120671  0.000000
+       1.0 2026-09-02   low_pbr  6  0.645557  0.600000
+       1.0 2026-09-02 low_ex_KR  5  0.698143  0.500000
+       1.0 2026-10-16       all  7  0.466226  0.285714
+       1.0 2026-10-16   low_pbr  6  0.826373  0.600000
+       1.0 2026-10-16 low_ex_KR  5  0.567110  0.300000
+
+fq5_pbr_change_correlation
+ n  pearson  spearman  permutation_p  permutations
+ 6 0.162124       0.6         0.6375           720
+
+fq5_recent_summary
+ scope      first       last  observations  n  threshold  start_low  end_low  resolved  ever_crossed
+     7 2026-10-19 2026-12-04           238  7        0.6          4        4         0             0
+     7 2026-10-19 2026-12-04           238  7        0.8          6        6         0             0
+     7 2026-10-19 2026-12-04           238  7        1.0          6        6         0             0
+    10 2026-10-19 2026-12-04           340 10        0.6          7        7         0             0
+    10 2026-10-19 2026-12-04           340 10        0.8          9        9         0             0
+    10 2026-10-19 2026-12-04           340 10        1.0          9        9         0             0

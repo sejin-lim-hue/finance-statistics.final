@@ -1,0 +1,3 @@
+﻿sample,n_start,n_end,eligible_start_top,retained,expected_random,p_random_ge_observed
+date-specific,923,2667,30,20,0.3374578177727784,6.863499323762423e-36
+common,891,891,30,20,1.0101010101010102,2.4514747591195992e-26
